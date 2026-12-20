@@ -1,0 +1,68 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3164 >>
+stream
+1 0 0 1 0 -8 cm
+0.19 0.36 0.34 RG 48 746 m 547 746 l S
+BT /F2 10 Tf 0.19 0.36 0.34 rg 1 0 0 1 48 807 Tm (COMPUTER SCIENCE STUDENT) Tj ET
+BT /F2 25 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 779 Tm (Ansh Saxena) Tj ET
+BT /F1 10.5 Tf 0.31 0.38 0.45 rg 1 0 0 1 48 760 Tm (First-year B.Tech, Computer Science and Engineering | NST-BLR) Tj ET
+BT /F1 10 Tf 0.19 0.36 0.34 rg 1 0 0 1 48 728 Tm (anshsaxena08012008@gmail.com | github.com/Anshsaxena07) Tj ET
+BT /F2 11 Tf 0.19 0.36 0.34 rg 1 0 0 1 48 697 Tm (SUMMARY) Tj ET
+BT /F1 10 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 680 Tm (Builds small browser experiments around tokenization, sentence embeddings,) Tj ET
+BT /F1 10 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 665 Tm (and prompt analysis while learning Python, HTML, and CSS.) Tj ET
+BT /F2 11 Tf 0.19 0.36 0.34 rg 1 0 0 1 48 630 Tm (EDUCATION) Tj ET
+BT /F2 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 613 Tm (B.Tech, Computer Science and Engineering | NST-BLR | First year) Tj ET
+BT /F2 11 Tf 0.19 0.36 0.34 rg 1 0 0 1 48 578 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 561 Tm (Currently learning: Python, HTML, CSS) Tj ET
+BT /F1 10 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 546 Tm (Used in projects: JavaScript, Plotly.js, Transformers.js, Groq API) Tj ET
+BT /F2 11 Tf 0.19 0.36 0.34 rg 1 0 0 1 48 511 Tm (PROJECTS) Tj ET
+BT /F2 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 493 Tm (LLM Pipeline Explorer | github.com/Anshsaxena07/llm-pipeline-explorer) Tj ET
+BT /F1 10 Tf 0.31 0.38 0.45 rg 1 0 0 1 48 478 Tm (JavaScript | Plotly.js | Transformers.js) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 462 Tm (Built an interactive tokenizer and vocabulary explorer with frequency-ranked tokens,) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 448 Tm (token IDs, and unknown-token handling.) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 432 Tm (Implemented character-trigram and MiniLM sentence embeddings; reduced vectors to 3D) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 418 Tm (with PCA and plotted sentence relationships.) Tj ET
+BT /F2 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 386 Tm (LLM Playground | github.com/Anshsaxena07/llm-playground) Tj ET
+BT /F1 10 Tf 0.31 0.38 0.45 rg 1 0 0 1 48 371 Tm (JavaScript | Groq API) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 355 Tm (Built a prompt workspace with model selection, few-shot examples, and rule-based) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 341 Tm (prompt-technique analysis.) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 325 Tm (Streamed chat completions and displayed time-to-first-token, tokens per second,) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 311 Tm (and token-usage data.) Tj ET
+BT /F2 11 Tf 0.19 0.36 0.34 rg 1 0 0 1 48 276 Tm (COURSEWORK) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 259 Tm (Completed five issue-based tasks in the Exercism JavaScript repository:) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 245 Tm (documented exercises, checked behavior and test coverage, and made focused) Tj ET
+BT /F1 10.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 48 231 Tm (test-suite updates.) Tj ET
+BT /F1 10 Tf 0.19 0.36 0.34 rg 1 0 0 1 48 211 Tm (github.com/nst-org/exercism-javascript) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3617
+%%EOF
